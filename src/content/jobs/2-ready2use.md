@@ -1,7 +1,7 @@
 ---
 company: 'Ready2Use S.r.l.'
 from: '2024-06'
-to: null
+to: '2026-05'
 role: 'Java Backend Developer'
 where: 'Pescara, Abruzzo, Italy'
 languages: ['Java', 'Scala 3', 'Typescript', 'Python', 'Elixir']
